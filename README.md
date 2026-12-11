@@ -13,3 +13,6 @@ Core checks run on initial development: first circle, duplicate fix, poor accura
 
 ## Next
 Dedicated free Supabase project or organization, RLS policies, authenticated GPS ingestion and server deduplication, private profile/friends and aggregate rankings, quota monitoring, privacy review, end-to-end tests. No secrets in public code. No paid plan without approval.
+
+## Auth and GPS update
+The previously empty Supabase project is now the authentication backend (publishable key only). Email/password signup, sign-in, sign-out and recovery are wired to Supabase Auth. Hosted default SMTP limits email recipients to organization members; public email delivery and redirect settings still need configuration. No end-to-end account creation or actual device GPS test performed. New local exploration storage is scoped to account ID; prior preview progress is preserved separately, not automatically assigned. Fresh GPS fixes up to 10 m reported accuracy unlock cells; imprecise fixes display in amber with a blue accuracy circle, stale/duplicate fixes do not unlock. Auth is required for exploration. Cloud sync is not yet enabled.
